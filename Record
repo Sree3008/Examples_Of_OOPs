@@ -1,0 +1,22 @@
+//Example for record class
+import java.util.*;
+record Student(int roll,String name){
+    public void display(){
+        System.out.println(roll+" "+name);
+    }
+}
+class Main{
+    public static void main(String[] args){
+        Scanner ob=new Scanner(System.in);
+        Student s1=new Student(100,"Subha");
+        Student s2=new Student(100,"Subha");
+        //.equals()
+        System.out.println(s1.equals(s2));
+        //hashCode() returns the hashed integer value
+        System.out.println(s1.hashCode());
+        s1.display();
+        System.out.println("Without display method");
+        System.out.print(s1);
+        //toString() method will be invoked automatically
+    }
+}
